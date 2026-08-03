@@ -4,62 +4,17 @@ import {
 } from "../pages/shoppingCartFixture";
 
 import {
-    convertDisplayedPriceToNumber,
-} from "../../helper/priceUtility";
+  expectOnlyAllowedValues,
+  expectPricesWithinRange,
+} from "../../helper/assertionUtility";
 
 import {
   productFiltersData,
 } from "../testData/productFiltersData";
 
-function expectOnlyAllowedValues(
-  actualValues: string[],
-  allowedValues: string[],
-  assertionMessage: string
-): void {
-  expect(
-    actualValues.length,
-    `${assertionMessage}. At least one product should be displayed`
-  ).toBeGreaterThan(0);
-
-  expect(
-    actualValues.every((actualValue) =>
-      allowedValues.includes(actualValue)
-    ),
-    `${assertionMessage}. Actual values: ${actualValues.join(
-      ", "
-    )}`
-  ).toBe(true);
-}
-
-function expectPricesWithinRange(
-  displayedPrices: string[],
-  minimumPrice: number,
-  maximumPrice: number,
-  assertionMessage: string
-): void {
-  expect(
-    displayedPrices.length,
-    `${assertionMessage}. At least one product should be displayed`
-  ).toBeGreaterThan(0);
-
-  const numericPrices = displayedPrices.map(
-    convertDisplayedPriceToNumber
-  );
-
-  expect(
-    numericPrices.every(
-      (price) =>
-        price >= minimumPrice &&
-        price <= maximumPrice
-    ),
-    `${assertionMessage}. Actual prices: ${displayedPrices.join(
-      ", "
-    )}`
-  ).toBe(true);
-}
 
 test.describe(
-  "REQ-007 | Product Filters",
+  "REQ-007 | Product Filters @functional @filters",
   () => {
     test.beforeEach(async ({ homePage }) => {
       await homePage.launchApplication();

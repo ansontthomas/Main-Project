@@ -6,7 +6,7 @@ import {
 import productComparisonData from "../testData/productComparisonData";
 
 test.describe(
-  "REQ-008 | Product Comparison",
+  "REQ-008 | Product Comparison @functional @comparison",
   () => {
     test.beforeEach(
       async ({

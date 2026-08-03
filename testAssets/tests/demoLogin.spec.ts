@@ -1,7 +1,7 @@
 import { test, expect } from "../pages/shoppingCartFixture";
 import { homePageData } from "../testData/homePageData";
 
-test.describe("REQ-002 | Demo Login", () => {
+test.describe("REQ-002 | Demo Login @functional @functional @login", () => {
   test.beforeEach(async ({ homePage }) => {
     await homePage.launchApplication();
   });

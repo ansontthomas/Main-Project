@@ -11,7 +11,7 @@ import {
 
 
 test.describe(
-  "REQ-009 | Add to Cart",
+  "REQ-009 | Add to Cart @functional @addtocart",
   () => {
     test.beforeEach(
       async ({

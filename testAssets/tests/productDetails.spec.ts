@@ -8,7 +8,7 @@ import {
 } from "../testData/productDetailsData";
 
 test.describe(
-  "REQ-006 | Product Details",
+  "REQ-006 | Product Details @functional @details",
   () => {
     test.beforeEach(
       async ({ homePage }) => {

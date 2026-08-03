@@ -7,7 +7,7 @@ import {
   productListData,
 } from "../testData/productListData";
 
-test.describe("REQ-005 | Product List", () => {
+test.describe("REQ-005 | Product List @functional @list", () => {
   test.beforeEach(async ({ homePage }) => {
     await homePage.launchApplication();
   });

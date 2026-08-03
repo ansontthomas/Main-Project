@@ -5,7 +5,7 @@ import { buildAddedToCartMessage, } from "../../helper/messageUtility";
 import { generateFutureExpirationDate } from "../../helper/dateUtility";
 import { convertDisplayedPriceToNumber } from "../../helper/priceUtility";
 test.describe(
-    "E2E | Product Purchase",
+    "E2E | Product Purchase @e2e @regression",
     () => {
         test.beforeEach(
             async ({

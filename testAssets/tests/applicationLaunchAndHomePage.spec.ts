@@ -8,7 +8,7 @@ import {
 } from "../testData/homePageData";
 
 test.describe(
-    "REQ-001 | Application Launch and Home Page",
+    "REQ-001 | Application Launch and Home Page @functional @homepage",
     () => {
         test.beforeEach(async ({ homePage }) => {
             await test.step(

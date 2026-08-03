@@ -7,7 +7,7 @@ import {
   catalogSearchData,
 } from "../testData/catalogSearchData";
 
-test.describe("REQ-004 | Catalog Search", () => {
+test.describe("REQ-004 | Catalog Search @functional @catalogsearch", () => {
   test.beforeEach(async ({ homePage }) => {
     await homePage.launchApplication();
   });
