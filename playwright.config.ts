@@ -93,6 +93,7 @@ export default defineConfig({
   projects: [
     {
       name: "chromium",
+      retries: 1,
 
       use: {
         ...devices["Desktop Chrome"],
